@@ -14,3 +14,6 @@
   .intro-aside .eyebrow{grid-column:1;grid-row:4;align-self:start;margin-top:25px}
   .intro-links{grid-column:2;grid-row:4;align-self:start}
 }
+
+/* Rounded rectangular portrait on desktop and mobile. */
+.intro .monogram{border-radius:18px;overflow:hidden}
